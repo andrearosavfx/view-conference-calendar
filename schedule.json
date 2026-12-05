@@ -464,7 +464,7 @@
     "startTime": "15:15",
     "endTime": "16:15",
     "track": "VFX",
-    "imageUrl": "",
+    "imageUrl": "https://s3.amazonaws.com/view-conference-www/assets/article/2026/10/07/alessandosalisbanner_feature.jpg",
     "url": "https://www.viewconference.it/article/1339"
   },
   {
@@ -704,7 +704,7 @@
     "startTime": "13:00",
     "endTime": "17:00",
     "track": "Animation",
-    "imageUrl": "",
+    "imageUrl": "https://s3.amazonaws.com/view-conference-www/assets/article/2026/08/11/onf-1151-jfpp-blogpost-3840x2160-1-1-1280x720_feature.jpg",
     "url": "https://www.viewconference.it/article/1250"
   },
   {
@@ -1052,7 +1052,7 @@
     "startTime": "14:00",
     "endTime": "15:00",
     "track": "AI & Tech",
-    "imageUrl": "",
+    "imageUrl": "https://s3.amazonaws.com/view-conference-www/assets/article/2026/09/16/gretchenlibbybanner_feature.jpg",
     "url": "https://www.viewconference.it/article/1297"
   },
   {
@@ -1088,7 +1088,7 @@
     "startTime": "15:15",
     "endTime": "16:15",
     "track": "VFX",
-    "imageUrl": "",
+    "imageUrl": "https://s3.amazonaws.com/view-conference-www/assets/article/2026/10/03/sanjayjajubanner_feature.jpg",
     "url": "https://www.viewconference.it/article/1355"
   },
   {
